@@ -1,0 +1,123 @@
+var multiConfig = {
+  "THISROOM": "longhous",   
+  "locationColor": "#c9b37e",
+  "locationBackground": "#1a1a1a",
+  "currentView": "",
+  "viewList": [
+    "traininggrounds",
+    "stables",
+    "docks",
+    "forest",
+    "eirikr",
+    "healersroom",
+    "bathhouse",
+    "korbuscabin",
+    "keldascabin",
+    "astrid",
+    "longhousehall",
+    "outerring"
+  ],
+  "defaultView": "longhousehall"
+};
+
+var roomstuff = {
+  "rooms": {
+
+    "traininggrounds": {
+      "rName": "Training Grounds",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/traininggroundsbackground.jpeg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/traininggrounds.jpg'><br><i>Steel meets will beneath open sky.</i></center>",
+      "roomdesc": "The earth here is packed hard by countless drills and fallen sweat...",
+      "deepdesc": "The moment your boots touch the packed earth, the air changes. The wind carries the sharp tang of iron and sweat, the echo of shouted commands, the thud of bodies hitting the ground. Sunlight glints off weapon racks, catching on blades honed by repetition and stubborn resolve. Scored wooden dummies stand like scarred veterans, each bearing the memory of a hundred strikes. Dust rises with every step, swirling around your ankles like restless spirits. The ground itself feels alive—vibrating faintly with the rhythm of drills, the clash of steel, the heartbeat of warriors being forged. Here, hesitation burns away. Here, strength is carved into bone."
+    },
+
+    "stables": { 
+      "rName": "The Longhouse Stables", 
+      "backgroundImage": "https://soi-longhous.hyperchat.com/stables-hay-background.jpg",
+      "roomtop": "<center><img src='https://soi-testwork.hyperchat.com/HorseStables.png'><br><i>Warm breath and quiet hooves.</i></center>", 
+      "roomdesc": "Lanterns glow softly against timber beams...",
+      "deepdesc": "Crossing into the stables is like stepping into a gentler world. The air is warm with the scent of hay, leather, and living breath. Lantern light spills across the stalls, turning dust motes into drifting gold. Horses shift softly in their bedding, their ears flicking toward you, their presence steady and grounding. Wooden beams arch overhead like the ribs of some ancient creature, sheltering mounts who have carried riders through storm, battle, and silence. The soft snort of a horse, the creak of a stall door, the whisper of straw underfoot—each sound settles into your bones. This place hums with quiet loyalty. A sanctuary of strength without violence."
+    },
+
+    "docks": {
+      "rName": "The Docks",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/Docksbackground.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/Dockstop.jpg'><br><i>The edge of the world begins here.</i></center>",
+      "roomdesc": "Salt hangs heavy in the air...",
+      "deepdesc": "The air sharpens the moment you step onto the planks. Salt clings to your skin, carried by a wind that tastes of distant storms and unseen lands. Ropes creak against wooden posts, and the hulls of longships groan like sleeping beasts dreaming of the sea. Gulls cry overhead, their voices cutting through the rhythmic slap of waves against the pier. Lanterns sway gently, casting trembling reflections across dark water. Every board beneath your feet is worn smooth by travelers—those returning with stories, and those leaving with none yet written. Here, the horizon is a promise. And the sea keeps every secret."
+    },
+
+    "forest": {
+      "rName": "The Forest",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/forestback.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/foresttopforwoods.jpg'><br><i>The woods watch everything.</i></center>",
+      "roomdesc": "The trees close in as if listening...",
+      "deepdesc": "The moment you cross beneath the canopy, the world narrows. Light filters through the branches in thin, shifting ribbons. The air cools, thick with moss and earth, and every sound seems amplified—the snap of a twig, the distant call of a raven, your own breath. Shadows stretch long between the trees, moving in ways that make you question whether you’re alone. The forest floor muffles your steps, as if the land itself is deciding whether to welcome you or swallow you whole. Ancient trunks rise like pillars of a forgotten temple, their bark etched with time. This is no passive wilderness. It listens. It remembers."
+    },
+
+    "eirikr": {
+      "rName": "Eirikr’s Cabin",
+      "backgroundImage": "https://soi-testwork.hyperchat.com/bg.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/EirikrHome.jpg'><br><i>Authority carried in silence.</i></center>",
+      "roomdesc": "This chamber carries weight...",
+      "deepdesc": "Crossing the threshold feels like entering a held breath. The air is still, heavy with the scent of pine, leather, and quiet discipline. Furs line the walls, trophies stand in solemn rows, and every object seems placed with deliberate purpose. The fire burns low, casting long shadows that stretch across the floor like watchful sentinels. A single chair sits near the hearth—simple, sturdy, unadorned. This is not a place of comfort. It is a place of decisions, of weight, of unspoken expectations. Here, silence speaks louder than any command. And respect is carved, not demanded."
+    },
+
+    "healersroom": {
+      "rName": "The Healer’s Room",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/healersbackground.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/healersroom.jpeg'><br><i>Pain enters here—and leaves changed.</i></center>",
+      "roomdesc": "The scent of herbs and smoke lingers...",
+      "deepdesc": "The air shifts the moment you step inside—warm, fragrant, layered with herbs crushed under careful hands. Smoke curls from a small brazier, carrying the scent of sage and something older, something sacred. Light filters through woven curtains, softening the edges of every shadow. Cots line the walls, each one bearing the memory of someone who lay here in their weakest moment. Bowls, poultices, and bundles of dried plants rest on shelves worn smooth by years of use. The room hums with quiet purpose, with the steady rhythm of healing. Here, wounds are not just tended. They are understood."
+    },
+
+    "bathhouse": {
+      "rName": "The Bath House",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/bathbackground.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/bathhouse.jpg'><br><i>Steel is set aside. Steam tells the truth.</i></center>",
+      "roomdesc": "Steam rolls thick through the room...",
+      "deepdesc": "Warmth envelops you instantly—thick, humid, and soothing. Steam curls around your face, blurring the world into soft silhouettes. The scent of heated stone and clean water fills your lungs, washing away the sharpness of the outside world. Voices echo gently, softened by the mist. Weapons rest outside the door, forgotten for a moment. Here, scars are not hidden—they are stories shared in quiet confidence. Water laps against the edges of the pool, steady and calming. In this room, everyone is equal. And the truth rises with the steam."
+    },
+
+    "korbuscabin": {
+      "rName": "Korbus’s Cabin",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/korbuscabinbackground.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/Korbuscabinfirstpick.jpg'><br><i>Not yet a legend—becoming one.</i></center>",
+      "roomdesc": "Simple, worn, and honest...",
+      "deepdesc": "The cabin greets you with the scent of wood shavings and oil. Tools hang neatly on the walls, each one worn from honest work. A half‑finished project rests on the table—rough, imperfect, full of potential. The fire crackles softly, casting warm light across the space. Nothing here is extravagant. Everything is functional, purposeful, real. This is a place where greatness is not proclaimed—it is built, quietly, piece by piece. Here, ambition is a whisper. And effort is the only oath."
+    },
+
+    "keldascabin": {
+      "rName": "Kelda’s Cabin",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/keldabackground.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/keldascabin.jpg'><br><i>Some truths are whispered.</i></center>",
+      "roomdesc": "Low light and quiet corners define this space...",
+      "deepdesc": "Stepping inside feels like entering a secret. Shadows gather in the corners, softened by the glow of a single lantern. Charms hang from the rafters, swaying gently as if stirred by unseen breath. The air is warm, scented with herbs and something faintly sweet. Objects rest on shelves—keepsakes, tokens, fragments of stories never fully told. The room feels lived‑in, but guarded. A place where thoughts linger in the air long after they’re spoken. Here, vulnerability is a choice. And silence carries meaning."
+    },
+
+    "astrid": {
+      "rName": "Astrid's Alcove",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/Astrid-Alcove-Furbackground.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/Astrid-Alcove.png'><br><i>Happy within her creations.</i></center>",
+      "roomdesc": "A cozy creative nook filled with textures...",
+      "deepdesc": "The moment you enter, color greets you—soft furs, woven cloth, bits of fabric and thread arranged in gentle chaos. The air is warm with the scent of wool and dye. Tools lie scattered across a low table, each one touched by hands that create more than they destroy. Light spills through a small window, illuminating the textures that fill the space. This is a room of comfort, of craft, of quiet joy. Every object carries a piece of its maker. Here, creativity is a hearth. And the world softens at the edges."
+    },
+
+    "longhousehall": {
+      "rName": "The Great Longhouse Hall",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/bottomlayerforlonghouse.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/Longhouseroompagebackroomtop.png'><br><i>All paths lead back to the fire.</i></center>",
+      "roomdesc": "Firelight dances across timber beams...",
+      "deepdesc": "The moment you cross the threshold, the world shifts. Warmth rolls over your skin—thick, living warmth from a great central hearth whose flames rise and fall like a breathing beast. Smoke curls upward into the rafters, caught in the amber glow of torchlight that dances across carved beams older than memory itself. Furs drape over long benches. Shields rest against the walls, their edges worn from real battles, not ceremony. The scent of pine resin, steel, and fire‑kissed wood lingers in the air. Every surface bears the touch of hands that built, repaired, fought, feasted, and lived here. This is no silent hall. It hums with the low murmur of voices, the clatter of cups, the soft thud of boots on timber. A place where stories are traded like coin, where oaths are sworn, where the gods are spoken of in tones both reverent and defiant. And at the heart of it all, the fire waits—steady, patient, eternal. A reminder that even in the coldest lands, warmth can be carved from the world with enough will."
+    },
+
+    "outerring": {
+      "rName": "The Outer Ring",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/OOCbackgrounduse.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/OOCtopuse.png'><br><i>Where voices speak beyond the saga.<br>THIS IS AN OOC VIEW</i><br></center>",
+      "roomdesc": "This quiet chamber sits just beyond the fire circle...",
+      "deepdesc": "Crossing into the Outer Ring feels like stepping out of the story for a moment. The air is cooler, quieter, free of the weight carried inside the hall. The fire here burns lower, softer, offering warmth without expectation. Benches circle the space, worn smooth by countless conversations—some heavy, some light, all honest. Weapons rest against the wall, untouched. Here, titles fall away. Here, people speak as themselves, not as roles carved by fate. This is the breath between chapters. A place where truth can stretch its legs."
+    }
+
+  }
+};
